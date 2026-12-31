@@ -15,7 +15,7 @@ if(digit%2!=0)
 	{
 	num=num/10;
 }
-printf("the sum of the odd numberes in the number is:%d",sum);
+printf("git connected%d",sum);
 getch();
 return 0;
 }
